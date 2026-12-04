@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "启动服务（server/app.js）",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/app.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "PORT": "3000"
+      }
+    },
+    {
+      "name": "运行接口测试",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/test/api.test.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
