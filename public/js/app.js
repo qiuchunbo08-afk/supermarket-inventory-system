@@ -31,6 +31,10 @@
     const { name, params } = parseHash();
     const route = routes[name] || routes.dashboard;
 
+    /* 切换页面时关掉残留的弹窗，避免遮罩挡住新页面 */
+    document.querySelectorAll('#modalHost .modal-mask').forEach((el) => el.remove());
+    document.body.style.overflow = '';
+
     pageTitle.textContent = route.title;
     pageDesc.textContent = route.desc;
     document.title = `${route.title} · 欣欣超市库存盘点系统`;
