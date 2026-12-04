@@ -1,0 +1,25 @@
+{
+  "name": "supermarket-inventory-system",
+  "version": "1.0.0",
+  "description": "超市智能库存盘点系统 - 基于 Node.js + Express + SQLite 的全栈 CRUD 实习项目",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "node --watch server/app.js",
+    "test": "node test/api.test.js",
+    "reset-db": "node server/seed.js --reset"
+  },
+  "keywords": [
+    "inventory",
+    "crud",
+    "express",
+    "sqlite",
+    "restful-api"
+  ],
+  "author": "邱春博",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.1"
+  }
+}
