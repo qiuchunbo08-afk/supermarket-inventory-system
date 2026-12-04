@@ -6,6 +6,20 @@
 
 **技术栈**：HTML / CSS / JavaScript（原生） · Node.js · Express · SQLite · RESTful API · Git
 
+**仓库地址**：https://github.com/qiuchunbo08-afk/supermarket-inventory-system
+
+---
+
+## 界面预览
+
+| 仪表盘（库存总览 / 健康度 / 预警） | 商品管理（表单 + 列表 + 分页） |
+| --- | --- |
+| ![仪表盘](docs/screenshots/dashboard.png) | ![商品管理](docs/screenshots/products.png) |
+
+| 新增商品表单 | 深色模式 |
+| --- | --- |
+| ![商品表单](docs/screenshots/product-form.png) | ![深色模式](docs/screenshots/dark-mode.png) |
+
 ---
 
 ## 一、项目简介
@@ -161,18 +175,22 @@ npm run reset-db   # 清空数据库并恢复演示数据
 项目按"数据库 → 接口 → 页面 → 文档 → 测试"的顺序分阶段提交，完整反映开发过程：
 
 ```
-chore: 初始化项目结构与依赖配置
-feat(db): 设计 SQLite 表结构并写入初始化数据
-feat(api): 实现商品管理 CRUD 与盘点更新接口
-feat(api): 实现用户管理与盘点记录查询接口
-feat(api): 增加统计看板、CSV 导出与应用入口
-feat(ui): 搭建单页应用骨架与样式系统
-feat(ui): 实现 API 客户端、hash 路由与仪表盘
-feat(ui): 完成商品管理页的增删改查交互
-feat(ui): 增加用户管理、盘点记录与项目说明页
-test: 补充接口自动化测试用例
-docs: 编写项目文档、接口文档与测试记录
+5b6e802  chore: 初始化项目结构与依赖配置
+f5f2763  feat(db): 设计 SQLite 表结构并写入初始化数据
+41119d6  feat(api): 实现商品管理 CRUD 与盘点更新接口
+5d7d613  feat(api): 实现用户管理与盘点记录查询接口
+5c4a716  feat(api): 增加统计看板、CSV 导出与应用入口
+b329696  feat(ui): 搭建单页应用骨架与样式系统
+c659481  feat(ui): 实现 API 客户端、hash 路由与仪表盘
+f5d5444  feat(ui): 完成商品管理页的增删改查交互
+29447e0  feat(ui): 增加用户管理、盘点记录与项目说明页
+cecff72  fix(ui): 切换路由时清理残留弹窗遮罩
+19d728a  test: 补充 45 项接口自动化测试，使用独立测试库
+23c9aab  docs: 补全接口文档、数据库设计、测试记录与许可证
+8b33964  chore: 锁定依赖版本并统一换行符
 ```
+
+在仓库的 **Commits** 页面可以逐条查看每次提交改了哪些文件、多少行，完整反映"先数据库、再接口、再页面、最后测试与文档"的开发顺序。
 
 ## 九、作者
 
